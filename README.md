@@ -1,65 +1,31 @@
 # Owen Richards
 
-**Software Engineer** | Georgia Tech MS CS (ML) | CoStar Group
+I'm a full-stack software engineer in Richmond, Virginia. I work at **CoStar Group** as a Software Engineer II, mostly on backend systems and applied AI. I'm also studying part-time for an M.S. in Computer Science (Machine Learning) at **Georgia Tech**.
 
-Building distributed systems at scale. Specializing in event-driven architecture, real-time data pipelines, and ML infrastructure.
+My professional work is in private repositories. The projects below are personal ones I built to understand how these systems work. None of them has run in production, and each README lists what is missing.
 
+### Projects
 
-**Tech:** C#/.NET, TypeScript, React, SQL Server, Snowflake, ElasticSearch, Redis, Kafka, AWS
+| Project | What it is | Built with |
+|---------|------------|------------|
+| [**distributed-rate-limiter**](https://github.com/Owen-Richards/distributed-rate-limiter) | Four rate-limiting algorithms behind gRPC and HTTP, sharing limits across instances through Redis. Includes measured benchmarks. | Go, Redis, gRPC |
+| [**dotnet-event-driven-architecture**](https://github.com/Owen-Richards/dotnet-event-driven-architecture) | An order service using DDD, CQRS, and domain events. Integration tests run against real PostgreSQL, Redis, and RabbitMQ. | C#, .NET 8, MassTransit |
+| [**ml-feature-store**](https://github.com/Owen-Richards/ml-feature-store) | A small feature store with online serving, offline storage, and point-in-time joins. | Python, FastAPI, Redis, Parquet |
+| [**realtime-data-pipeline**](https://github.com/Owen-Richards/realtime-data-pipeline) | A streaming order pipeline, still in progress. The producer models and API are tested; the Spark job is not yet verified. | Python, Kafka, Spark |
 
-## Featured Projects
+I also keep [system design notes](https://github.com/Owen-Richards/system-design-interviews) and [algorithm patterns](https://github.com/Owen-Richards/leetcode-patterns).
 
-### Systems & Architecture
+### Tools I use
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**dotnet-event-driven-architecture**](https://github.com/Owen-Richards/dotnet-event-driven-architecture) | Production-ready microservices template with DDD, CQRS, and event sourcing | C#, .NET 8, MediatR, MassTransit, PostgreSQL, Redis |
-| [**distributed-rate-limiter**](https://github.com/Owen-Richards/distributed-rate-limiter) | High-performance rate limiter with multiple algorithms and gRPC API | Go, Redis, gRPC, Kubernetes |
-| [**system-design-interviews**](https://github.com/Owen-Richards/system-design-interviews) | Comprehensive system design documentation with architecture diagrams | Documentation, Mermaid |
+**Languages:** C#, TypeScript, Python, Go, SQL<br>
+**Backend and data:** .NET, Node.js, FastAPI, SQL Server, PostgreSQL, Redis, Kafka, Snowflake, Elasticsearch<br>
+**Cloud and AI:** AWS, Docker, Bedrock, LangGraph
 
-### Data & ML Engineering
+### Education
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**realtime-data-pipeline**](https://github.com/Owen-Richards/realtime-data-pipeline) | Production streaming pipeline with exactly-once semantics | Python, Kafka, Spark, Delta Lake, Terraform |
-| [**ml-feature-store**](https://github.com/Owen-Richards/ml-feature-store) | Lightweight feature store with online/offline serving | Python, FastAPI, Redis, Delta Lake |
-| [**mlops-sdg14**](https://github.com/Owen-Richards/mlops-sdg14) | Marine ecosystem ML platform for ocean sustainability | Python, PyTorch, MLflow |
+- **Georgia Institute of Technology**, M.S. Computer Science (Machine Learning), in progress
+- **University of Virginia**, B.S. Computer Science
 
-### Full-Stack & DevOps
+### Contact
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [**observability-platform**](https://github.com/Owen-Richards/observability-platform) | Logs, metrics, and traces with React dashboard | Go, TypeScript, ClickHouse, React |
-| [**typescript-api-starter**](https://github.com/Owen-Richards/typescript-api-starter) | Enterprise API template with auth, validation, 90%+ test coverage | TypeScript, Fastify, Prisma, Zod |
-| [**ai-nutritionist**](https://github.com/Owen-Richards/ai-nutritionist) | Serverless AI assistant on AWS | Python, TypeScript, AWS Lambda, Bedrock |
-
-## Technical Expertise
-
-```
-Languages:        C# ████████░░  TypeScript ████████░░  Python ████████░░  Go ██████░░░░
-Backend:          .NET ████████░░  Node.js ████████░░  FastAPI ██████░░░░
-Data:             Kafka ████████░░  Spark ██████░░░░  Redis ████████░░  PostgreSQL ████████░░
-Cloud:            AWS ████████░░  Docker ████████░░  Kubernetes ██████░░░░  Terraform ██████░░░░
-ML/AI:            PyTorch ██████░░░░  scikit-learn ██████░░░░  MLflow ████░░░░░░
-```
-
-## Education
-
-**Georgia Institute of Technology** — MS Computer Science (Machine Learning)
-**University of Virginia** — BS Computer Science, 3.92 GPA
-
-## Writing
-
-- [Designing Event-Driven Systems in .NET](https://github.com/Owen-Richards/dotnet-event-driven-architecture/blob/main/docs/architecture/README.md)
-- [System Design: Distributed Rate Limiter](https://github.com/Owen-Richards/system-design-interviews/tree/main/designs/02-rate-limiter)
-- [Building Real-time Data Pipelines with Kafka + Spark](https://github.com/Owen-Richards/realtime-data-pipeline/blob/main/docs/architecture.md)
-
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/owenlrichards/)
-[![Website](https://img.shields.io/badge/-owenlrichards.com-000000?style=flat-square&logo=vercel&logoColor=white)](https://owenlrichards.com)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:owenlrichards2000@gmail.com)
-
----
-
-<sub>Building distributed systems that scale. Open to Principal Engineer opportunities.</sub>
+[owenlrichards.com](https://owenlrichards.com) · [LinkedIn](https://www.linkedin.com/in/owenlrichards/) · [Email](mailto:owenlrichards2000@gmail.com)
