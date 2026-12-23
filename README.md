@@ -8,10 +8,10 @@ My professional work is in private repositories. The projects below are personal
 
 | Project | What it is | Built with |
 |---------|------------|------------|
-| [**distributed-rate-limiter**](https://github.com/Owen-Richards/distributed-rate-limiter) | Four rate-limiting algorithms behind gRPC and HTTP, sharing limits across instances through Redis. Includes measured benchmarks. | Go, Redis, gRPC |
+| [**distributed-rate-limiter**](https://github.com/Owen-Richards/distributed-rate-limiter) | Four rate-limiting algorithms behind gRPC and HTTP, with per-key rules and limits shared across instances through Redis. Includes measured benchmarks. | Go, Redis, gRPC |
 | [**dotnet-event-driven-architecture**](https://github.com/Owen-Richards/dotnet-event-driven-architecture) | An order service using DDD, CQRS, and domain events. Integration tests run against real PostgreSQL, Redis, and RabbitMQ. | C#, .NET 8, MassTransit |
 | [**ml-feature-store**](https://github.com/Owen-Richards/ml-feature-store) | A small feature store with online serving, offline storage, and point-in-time joins. | Python, FastAPI, Redis, Parquet |
-| [**realtime-data-pipeline**](https://github.com/Owen-Richards/realtime-data-pipeline) | A streaming order pipeline, still in progress. The producer models and API are tested; the Spark job is not yet verified. | Python, Kafka, Spark |
+| [**realtime-data-pipeline**](https://github.com/Owen-Richards/realtime-data-pipeline) | A streaming order pipeline that counts each order once, even after a retry or restart. CI runs it end to end. | Python, Kafka, Spark, Delta Lake |
 
 I also keep [system design notes](https://github.com/Owen-Richards/system-design-interviews) and [algorithm patterns](https://github.com/Owen-Richards/leetcode-patterns).
 
